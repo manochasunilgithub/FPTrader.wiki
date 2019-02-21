@@ -1,6 +1,6 @@
-                                                # ** FPTrader**
+                                                  FPTrader
 
-             Initial this page will be used as scratch pad to write down all services which will be built and help me write down various modes in which trading platform we will be able to use.
+Initial this page will be used as scratch pad to write down all services which will be built and help me write down various modes in which trading platform we will be able to use.
 
    Since this platform will be used for Pre Trading and post trading purposes, so essential to note down all services and how we can manage risk etc..
 
