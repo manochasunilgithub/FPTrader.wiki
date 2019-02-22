@@ -3,6 +3,8 @@ Initial this page will be used as scratch pad to write down all services which w
 
    Since this platform will be used for Pre Trading and post trading purposes, so essential to note down all services and how we can manage risk etc..
 
+![Architecture](https://github.com/manochasunilgithub/FPTrader/blob/master/architect.png)
+
 Latency concerns
  Various modes in which it can run
 1. Application Process - in memory Fix Engine ( for low latency and let each instance of trading platform/strategy host fix engine within the client.).
